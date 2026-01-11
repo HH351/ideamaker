@@ -1,0 +1,6 @@
+2025-11-27 19:11:54,192 - InternAgent-task_1764241914 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:11:54,339 - InternAgent-task_1764241914 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:11:58,355 - InternAgent-task_1764241914 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:11:58,370 - InternAgent-task_1764241914 - INFO - InternAgent interface initialized
+2025-11-27 19:11:58,370 - InternAgent-task_1764241914 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764241914
+2025-11-27 19:11:58,418 - InternAgent-task_1764241914 - INFO - InternAgent system started successfully

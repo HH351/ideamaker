@@ -1,0 +1,31 @@
+2025-11-27 19:23:05,281 - InternAgent-task_1764242585 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - InternAgent interface initialized
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242585
+2025-11-27 19:23:05,309 - InternAgent-task_1764242585 - INFO - InternAgent system started successfully
+2025-11-27 19:23:05,318 - InternAgent-task_1764242585 - INFO - Created new session session_1764242585 for task: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:23:05,320 - InternAgent-task_1764242585 - INFO - Created session session_1764242585: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:23:05,322 - InternAgent-task_1764242585 - INFO - Session created: session_1764242585
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - InternAgent system started successfully
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - Running session session_1764242585, iteration 0
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - Session session_1764242585: System -> Idea Innovation Agent
+2025-11-27 19:23:05,330 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242585
+2025-11-27 19:23:05,330 - InternAgent-task_1764242585 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242585
+2025-11-27 19:23:08,967 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242585
+2025-11-27 19:23:08,971 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:23:08,977 - InternAgent-task_1764242585 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242585
+2025-11-27 19:23:08,985 - InternAgent-task_1764242585 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:23:21,042 - InternAgent-task_1764242585 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242585
+2025-11-27 19:23:21,042 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Assessment Agent -> Survey Agent
+2025-11-27 19:23:21,056 - InternAgent-task_1764242585 - INFO - Survey Agent: Starting literature gathering for session session_1764242585
+2025-11-27 19:24:07,403 - InternAgent-task_1764242585 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242585
+2025-11-27 19:24:07,417 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:24:07,437 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242585
+2025-11-27 19:24:14,912 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242585
+2025-11-27 19:24:14,915 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:24:14,932 - InternAgent-task_1764242585 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242585
+2025-11-27 19:24:19,826 - InternAgent-task_1764242585 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242585
+2025-11-27 19:24:19,830 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Assessment Agent -> System
+2025-11-27 19:24:19,890 - InternAgent-task_1764242585 - INFO - Session session_1764242585 is awaiting feedback
+2025-11-27 19:24:19,969 - InternAgent-task_1764242585 - INFO - Session is awaiting feedback, pausing execution

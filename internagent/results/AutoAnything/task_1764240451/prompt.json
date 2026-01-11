@@ -1,0 +1,9 @@
+{
+    "system": "You are an ambitious PhD student who is looking to publish a paper that will contribute significantly to the field.",
+    "task_description": "Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.",
+    "domain": "Cost Performance Co Optimization for the Chiplet Era",
+    "background": "Cost Performance Co Optimization for the Chiplet Era",
+    "constraints": [
+        "这里不用HBM怎没昂"
+    ]
+}

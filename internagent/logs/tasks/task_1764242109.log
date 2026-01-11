@@ -1,0 +1,49 @@
+2025-11-27 19:15:09,888 - InternAgent-task_1764242109 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:15:09,969 - InternAgent-task_1764242109 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - InternAgent interface initialized
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - InternAgent system started successfully
+2025-11-27 19:15:13,861 - InternAgent-task_1764242109 - INFO - Created new session session_1764242113 for task: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Created session session_1764242113: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Session created: session_1764242113
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - InternAgent system started successfully
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Running session session_1764242113, iteration 0
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Session session_1764242113: System -> Idea Innovation Agent
+2025-11-27 19:15:13,872 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242113
+2025-11-27 19:15:13,879 - InternAgent-task_1764242109 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242113
+2025-11-27 19:15:18,859 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242113
+2025-11-27 19:15:18,859 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:15:18,915 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242113
+2025-11-27 19:15:18,919 - InternAgent-task_1764242109 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:15:23,778 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242113
+2025-11-27 19:15:23,778 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> Survey Agent
+2025-11-27 19:15:23,805 - InternAgent-task_1764242109 - INFO - Survey Agent: Starting literature gathering for session session_1764242113
+2025-11-27 19:17:40,447 - InternAgent-task_1764242109 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242113
+2025-11-27 19:17:40,502 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:17:40,535 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242113
+2025-11-27 19:17:48,978 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242113
+2025-11-27 19:17:48,980 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:17:48,999 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242113
+2025-11-27 19:17:54,406 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242113
+2025-11-27 19:17:54,408 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> System
+2025-11-27 19:17:54,471 - InternAgent-task_1764242109 - INFO - Session session_1764242113 is awaiting feedback
+2025-11-27 19:17:54,513 - InternAgent-task_1764242109 - INFO - Session is awaiting feedback, pausing execution
+2025-11-27 19:18:44,932 - InternAgent-task_1764242109 - INFO - Adding user feedback to session session_1764242113
+2025-11-27 19:18:44,944 - InternAgent-task_1764242109 - INFO - Session session_1764242113: System -> Assessment Agent
+2025-11-27 19:18:45,029 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242113
+2025-11-27 19:18:51,731 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242113
+2025-11-27 19:18:51,734 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> Survey Agent
+2025-11-27 19:18:51,757 - InternAgent-task_1764242109 - INFO - Survey Agent: Starting literature gathering for session session_1764242113
+2025-11-27 19:19:41,571 - InternAgent-task_1764242109 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242113
+2025-11-27 19:19:41,571 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:19:41,580 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242113
+2025-11-27 19:19:49,686 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242113
+2025-11-27 19:19:49,686 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:19:49,707 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242113
+2025-11-27 19:19:56,649 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242113
+2025-11-27 19:19:56,649 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> System
+2025-11-27 19:19:56,665 - InternAgent-task_1764242109 - INFO - System: Session session_1764242113 completed successfully after 2 iterations
+2025-11-27 19:19:56,665 - InternAgent-task_1764242109 - INFO - User feedback added successfully
+2025-11-27 19:19:56,667 - InternAgent-task_1764242109 - INFO - Retrieved 1 top ideas
+2025-11-27 19:19:59,332 - InternAgent-task_1764242109 - INFO - Visualization saved: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109\task_1764242109\task_1764242109_ideas_session_1764242113.pdf

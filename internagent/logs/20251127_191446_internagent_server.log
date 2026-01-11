@@ -1,0 +1,300 @@
+2025-11-27 19:15:09,877 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109
+2025-11-27 19:15:09,880 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109\prompt.json
+2025-11-27 19:15:09,880 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109
+2025-11-27 19:15:09,888 - InternAgent-task_1764242109 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:15:09,969 - InternAgent-task_1764242109 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:15:09,972 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,821 - internagent.mas.models.openai_model - INFO - OpenAI client initialized with model: gemini-2.5-flash-lite via https://generativelanguage.googleapis.com/v1beta/openai
+2025-11-27 19:15:13,821 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: generation with provider: openai
+2025-11-27 19:15:13,821 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,821 - internagent.mas.agents.survey_agent - INFO - Paper survey tool initialized successfully
+2025-11-27 19:15:13,821 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: survey with provider: openai
+2025-11-27 19:15:13,821 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,821 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: reflection with provider: openai
+2025-11-27 19:15:13,837 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,837 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: evolution with provider: openai
+2025-11-27 19:15:13,837 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,837 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: ranking with provider: openai
+2025-11-27 19:15:13,837 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:15:13,837 - internagent.mas.agents.scholar_agent - INFO - Literature search tool initialized successfully
+2025-11-27 19:15:13,837 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: scholar with provider: openai
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - InternAgent interface initialized
+2025-11-27 19:15:13,837 - InternAgent-API - INFO - Starting idea generation for task: task_1764242109
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109
+2025-11-27 19:15:13,837 - InternAgent-task_1764242109 - INFO - InternAgent system started successfully
+2025-11-27 19:15:13,861 - InternAgent-task_1764242109 - INFO - Created new session session_1764242113 for task: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Created session session_1764242113: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Session created: session_1764242113
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - InternAgent system started successfully
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Running session session_1764242113, iteration 0
+2025-11-27 19:15:13,865 - InternAgent-task_1764242109 - INFO - Session session_1764242113: System -> Idea Innovation Agent
+2025-11-27 19:15:13,872 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242113
+2025-11-27 19:15:13,879 - InternAgent-task_1764242109 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242113
+2025-11-27 19:15:13,910 - internagent.mas.agents.generation_agent - ERROR - Default: No reference Code, simple idea-gen
+2025-11-27 19:15:18,859 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242113
+2025-11-27 19:15:18,859 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:15:18,915 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242113
+2025-11-27 19:15:18,919 - InternAgent-task_1764242109 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:15:23,778 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242113
+2025-11-27 19:15:23,778 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> Survey Agent
+2025-11-27 19:15:23,805 - InternAgent-task_1764242109 - INFO - Survey Agent: Starting literature gathering for session session_1764242113
+2025-11-27 19:15:26,006 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: chiplet design OR chiplet architecture OR heterogeneous integration AND reinforcement learning OR machine learning OR AI OR cost optimization OR performance optimization OR co-optimization
+2025-11-27 19:15:26,028 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: chiplet design OR chiplet architecture OR heterogeneous integration AND reinforcement learning OR machine learning OR AI OR cost optimization OR performance optimization OR co-optimization
+2025-11-27 19:15:43,766 - internagent.mas.tools.literature_search - ERROR - arXiv search error: 429
+2025-11-27 19:15:43,766 - internagent.mas.tools.literature_search - INFO - Retrying in 10 seconds due to error...
+2025-11-27 19:15:53,757 - internagent.mas.tools.literature_search - ERROR - Error searching arXiv: cannot access local variable 'xml_data' where it is not associated with a value
+2025-11-27 19:15:53,759 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: reinforcement learning AND chiplet selection OR chiplet composition OR chiplet assembly OR performance metrics OR latency OR power consumption
+2025-11-27 19:15:53,761 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: reinforcement learning AND chiplet selection OR chiplet composition OR chiplet assembly OR performance metrics OR latency OR power consumption
+2025-11-27 19:16:10,444 - internagent.mas.tools.literature_search - ERROR - arXiv search error: 429
+2025-11-27 19:16:10,449 - internagent.mas.tools.literature_search - INFO - Retrying in 10 seconds due to error...
+2025-11-27 19:16:20,437 - internagent.mas.tools.literature_search - ERROR - Error searching arXiv: cannot access local variable 'xml_data' where it is not associated with a value
+2025-11-27 19:16:20,437 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: chiplet communication routing OR inter-chiplet communication OR network-on-chip OR reinforcement learning OR adaptive routing OR dynamic routing AND cost performance trade-off
+2025-11-27 19:16:20,437 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: chiplet communication routing OR inter-chiplet communication OR network-on-chip OR reinforcement learning OR adaptive routing OR dynamic routing AND cost performance trade-off
+2025-11-27 19:17:08,094 - internagent.mas.tools.literature_search - ERROR - arXiv search error: 429
+2025-11-27 19:17:08,094 - internagent.mas.tools.literature_search - INFO - Retrying in 10 seconds due to error...
+2025-11-27 19:17:18,095 - internagent.mas.tools.literature_search - ERROR - Error searching arXiv: cannot access local variable 'xml_data' where it is not associated with a value
+2025-11-27 19:17:26,517 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:27,528 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 9
+2025-11-27 19:17:27,962 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:28,972 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 8
+2025-11-27 19:17:29,390 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:30,403 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 7
+2025-11-27 19:17:30,827 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:31,822 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 6
+2025-11-27 19:17:32,259 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:33,267 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 5
+2025-11-27 19:17:33,672 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:34,680 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 4
+2025-11-27 19:17:35,033 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:36,042 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 3
+2025-11-27 19:17:36,459 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:37,468 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 2
+2025-11-27 19:17:37,862 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:38,864 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 1
+2025-11-27 19:17:39,262 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:40,406 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 0
+2025-11-27 19:17:40,444 - internagent.mas.agents.scholar_agent - ERROR - Error generating relevance summary: Agent ScholarAgent failed after max retries: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:17:40,447 - InternAgent-task_1764242109 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242113
+2025-11-27 19:17:40,502 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:17:40,535 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242113
+2025-11-27 19:17:48,978 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242113
+2025-11-27 19:17:48,980 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:17:48,999 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242113
+2025-11-27 19:17:49,010 - internagent.mas.agents.ranking_agent - INFO - Ranking 3 hypotheses in 1 batches
+2025-11-27 19:17:54,406 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242113
+2025-11-27 19:17:54,408 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> System
+2025-11-27 19:17:54,471 - InternAgent-task_1764242109 - INFO - Session session_1764242113 is awaiting feedback
+2025-11-27 19:17:54,513 - InternAgent-task_1764242109 - INFO - Session is awaiting feedback, pausing execution
+2025-11-27 19:17:54,513 - InternAgent-API - INFO - Task task_1764242109 is awaiting user feedback
+2025-11-27 19:18:44,932 - InternAgent-API - INFO - Processing feedback for task: task_1764242109
+2025-11-27 19:18:44,932 - InternAgent-task_1764242109 - INFO - Adding user feedback to session session_1764242113
+2025-11-27 19:18:44,944 - InternAgent-task_1764242109 - INFO - Session session_1764242113: System -> Assessment Agent
+2025-11-27 19:18:45,029 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242113
+2025-11-27 19:18:51,731 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242113
+2025-11-27 19:18:51,734 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> Survey Agent
+2025-11-27 19:18:51,757 - InternAgent-task_1764242109 - INFO - Survey Agent: Starting literature gathering for session session_1764242113
+2025-11-27 19:18:54,375 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: graph neural network OR GNN OR relational learning OR reinforcement learning OR RL OR chiplet OR chipletization AND cost optimization OR performance optimization OR co-optimization
+2025-11-27 19:18:54,377 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: graph neural network OR GNN OR relational learning OR reinforcement learning OR RL OR chiplet OR chipletization AND cost optimization OR performance optimization OR co-optimization
+2025-11-27 19:19:04,788 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST graph neural network OR GNN OR relational learning OR reinforcement learning OR RL OR chiplet OR chipletization AND cost optimization OR performance optimization OR co-optimization success!
+2025-11-27 19:19:04,805 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:19:04,810 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: chiplet selection OR chiplet routing OR interconnects OR reinforcement learning OR RL AND performance-cost trade-off OR design space exploration
+2025-11-27 19:19:04,814 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: chiplet selection OR chiplet routing OR interconnects OR reinforcement learning OR RL AND performance-cost trade-off OR design space exploration
+2025-11-27 19:19:10,977 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST chiplet selection OR chiplet routing OR interconnects OR reinforcement learning OR RL AND performance-cost trade-off OR design space exploration success!
+2025-11-27 19:19:10,996 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:19:11,001 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: chiplet OR heterogeneous integration OR manufacturing cost OR yield AND performance metrics OR latency OR power consumption OR simulation OR modeling
+2025-11-27 19:19:11,003 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: chiplet OR heterogeneous integration OR manufacturing cost OR yield AND performance metrics OR latency OR power consumption OR simulation OR modeling
+2025-11-27 19:19:14,869 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST chiplet OR heterogeneous integration OR manufacturing cost OR yield AND performance metrics OR latency OR power consumption OR simulation OR modeling success!
+2025-11-27 19:19:14,880 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:19:14,913 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: graph representation OR graph embedding AND chiplet architecture OR system architecture OR design optimization OR emergent strategies
+2025-11-27 19:19:14,916 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: graph representation OR graph embedding AND chiplet architecture OR system architecture OR design optimization OR emergent strategies
+2025-11-27 19:19:16,813 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST graph representation OR graph embedding AND chiplet architecture OR system architecture OR design optimization OR emergent strategies success!
+2025-11-27 19:19:16,931 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:19:27,766 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:28,785 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 9
+2025-11-27 19:19:29,197 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:30,203 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 8
+2025-11-27 19:19:30,649 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:31,649 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 7
+2025-11-27 19:19:32,072 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:33,058 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 6
+2025-11-27 19:19:33,504 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:34,476 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 5
+2025-11-27 19:19:34,932 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:35,935 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 4
+2025-11-27 19:19:36,375 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:37,373 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 3
+2025-11-27 19:19:37,718 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:38,726 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 2
+2025-11-27 19:19:39,139 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:40,148 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 1
+2025-11-27 19:19:40,573 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:41,571 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 0
+2025-11-27 19:19:41,571 - internagent.mas.agents.scholar_agent - ERROR - Error generating relevance summary: Agent ScholarAgent failed after max retries: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:19:41,571 - InternAgent-task_1764242109 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242113
+2025-11-27 19:19:41,571 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:19:41,580 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242113
+2025-11-27 19:19:49,686 - InternAgent-task_1764242109 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242113
+2025-11-27 19:19:49,686 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:19:49,707 - InternAgent-task_1764242109 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242113
+2025-11-27 19:19:49,711 - internagent.mas.agents.ranking_agent - INFO - Ranking 3 hypotheses in 1 batches
+2025-11-27 19:19:56,649 - InternAgent-task_1764242109 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242113
+2025-11-27 19:19:56,649 - InternAgent-task_1764242109 - INFO - Session session_1764242113: Assessment Agent -> System
+2025-11-27 19:19:56,665 - InternAgent-task_1764242109 - INFO - System: Session session_1764242113 completed successfully after 2 iterations
+2025-11-27 19:19:56,665 - InternAgent-task_1764242109 - INFO - User feedback added successfully
+2025-11-27 19:19:56,667 - InternAgent-task_1764242109 - INFO - Retrieved 1 top ideas
+2025-11-27 19:19:59,332 - InternAgent-task_1764242109 - INFO - Visualization saved: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242109\task_1764242109\task_1764242109_ideas_session_1764242113.pdf
+2025-11-27 19:19:59,332 - InternAgent-API - INFO - Task task_1764242109 completed successfully after feedback
+2025-11-27 19:23:05,264 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242585
+2025-11-27 19:23:05,266 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242585\prompt.json
+2025-11-27 19:23:05,266 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242585
+2025-11-27 19:23:05,281 - InternAgent-task_1764242585 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - InternAgent interface initialized
+2025-11-27 19:23:05,296 - InternAgent-API - INFO - Starting idea generation for task: task_1764242585
+2025-11-27 19:23:05,296 - InternAgent-task_1764242585 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242585
+2025-11-27 19:23:05,309 - InternAgent-task_1764242585 - INFO - InternAgent system started successfully
+2025-11-27 19:23:05,318 - InternAgent-task_1764242585 - INFO - Created new session session_1764242585 for task: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:23:05,320 - InternAgent-task_1764242585 - INFO - Created session session_1764242585: Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.
+2025-11-27 19:23:05,322 - InternAgent-task_1764242585 - INFO - Session created: session_1764242585
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - InternAgent system started successfully
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - Running session session_1764242585, iteration 0
+2025-11-27 19:23:05,324 - InternAgent-task_1764242585 - INFO - Session session_1764242585: System -> Idea Innovation Agent
+2025-11-27 19:23:05,330 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242585
+2025-11-27 19:23:05,330 - InternAgent-task_1764242585 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242585
+2025-11-27 19:23:05,330 - internagent.mas.agents.generation_agent - ERROR - Default: No reference Code, simple idea-gen
+2025-11-27 19:23:08,967 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242585
+2025-11-27 19:23:08,971 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:23:08,977 - InternAgent-task_1764242585 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242585
+2025-11-27 19:23:08,985 - InternAgent-task_1764242585 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:23:14,082 - openai._base_client - INFO - Retrying request to /chat/completions in 0.439945 seconds
+2025-11-27 19:23:15,718 - openai._base_client - INFO - Retrying request to /chat/completions in 0.860665 seconds
+2025-11-27 19:23:21,042 - InternAgent-task_1764242585 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242585
+2025-11-27 19:23:21,042 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Assessment Agent -> Survey Agent
+2025-11-27 19:23:21,056 - InternAgent-task_1764242585 - INFO - Survey Agent: Starting literature gathering for session session_1764242585
+2025-11-27 19:23:21,863 - openai._base_client - INFO - Retrying request to /chat/completions in 0.415753 seconds
+2025-11-27 19:23:24,220 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: chiplet re-allocation OR dynamic chiplet assignment OR adaptive chiplet configuration AND workload characterization OR real-time workload analysis
+2025-11-27 19:23:24,226 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: chiplet re-allocation OR dynamic chiplet assignment OR adaptive chiplet configuration AND workload characterization OR real-time workload analysis
+2025-11-27 19:23:25,894 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST chiplet re-allocation OR dynamic chiplet assignment OR adaptive chiplet configuration AND workload characterization OR real-time workload analysis success!
+2025-11-27 19:23:25,913 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:23:26,399 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: performance degradation prediction OR chiplet performance monitoring OR system reliability AND heterogeneous chiplet systems OR multi-chiplet architectures
+2025-11-27 19:23:26,401 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: performance degradation prediction OR chiplet performance monitoring OR system reliability AND heterogeneous chiplet systems OR multi-chiplet architectures
+2025-11-27 19:23:28,159 - internagent.mas.tools.literature_search - ERROR - Semantic Scholar search error: 429
+2025-11-27 19:23:28,161 - internagent.mas.tools.literature_search - INFO - Retrying in 10 seconds due to error...
+2025-11-27 19:23:29,899 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST performance degradation prediction OR chiplet performance monitoring OR system reliability AND heterogeneous chiplet systems OR multi-chiplet architectures success!
+2025-11-27 19:23:29,937 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:23:38,171 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: cost-performance optimization OR resource utilization optimization OR power-performance trade-off AND chiplet design OR chiplet integration
+2025-11-27 19:23:38,175 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: cost-performance optimization OR resource utilization optimization OR power-performance trade-off AND chiplet design OR chiplet integration
+2025-11-27 19:23:40,435 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST cost-performance optimization OR resource utilization optimization OR power-performance trade-off AND chiplet design OR chiplet integration success!
+2025-11-27 19:23:40,455 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:23:40,495 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: dynamic resource management chiplet OR adaptive chiplet scheduling OR intelligent chiplet allocation AND performance efficiency OR underutilized chiplet resources
+2025-11-27 19:23:40,533 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: dynamic resource management chiplet OR adaptive chiplet scheduling OR intelligent chiplet allocation AND performance efficiency OR underutilized chiplet resources
+2025-11-27 19:23:41,654 - internagent.mas.tools.literature_search - INFO - No PubMed results found for query: dynamic resource management chiplet OR adaptive chiplet scheduling OR intelligent chiplet allocation AND performance efficiency OR underutilized chiplet resources
+2025-11-27 19:23:42,747 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST dynamic resource management chiplet OR adaptive chiplet scheduling OR intelligent chiplet allocation AND performance efficiency OR underutilized chiplet resources success!
+2025-11-27 19:23:42,814 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:23:53,098 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:23:54,109 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 9
+2025-11-27 19:23:54,697 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:23:55,736 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 8
+2025-11-27 19:23:56,373 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:23:57,360 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 7
+2025-11-27 19:23:57,697 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:23:58,693 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 6
+2025-11-27 19:23:59,027 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:00,034 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 5
+2025-11-27 19:24:00,421 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:01,582 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 4
+2025-11-27 19:24:02,032 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:03,035 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 3
+2025-11-27 19:24:03,466 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:04,474 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 2
+2025-11-27 19:24:04,976 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:05,989 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 1
+2025-11-27 19:24:06,370 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:07,359 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 0
+2025-11-27 19:24:07,371 - internagent.mas.agents.scholar_agent - ERROR - Error generating relevance summary: Agent ScholarAgent failed after max retries: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:07,403 - InternAgent-task_1764242585 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242585
+2025-11-27 19:24:07,417 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:24:07,437 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242585
+2025-11-27 19:24:14,912 - InternAgent-task_1764242585 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242585
+2025-11-27 19:24:14,915 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:24:14,932 - InternAgent-task_1764242585 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242585
+2025-11-27 19:24:14,946 - internagent.mas.agents.ranking_agent - INFO - Ranking 3 hypotheses in 1 batches
+2025-11-27 19:24:19,826 - InternAgent-task_1764242585 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242585
+2025-11-27 19:24:19,830 - InternAgent-task_1764242585 - INFO - Session session_1764242585: Assessment Agent -> System
+2025-11-27 19:24:19,890 - InternAgent-task_1764242585 - INFO - Session session_1764242585 is awaiting feedback
+2025-11-27 19:24:19,969 - InternAgent-task_1764242585 - INFO - Session is awaiting feedback, pausing execution
+2025-11-27 19:24:19,972 - InternAgent-API - INFO - Task task_1764242585 is awaiting user feedback
+2025-11-27 19:24:21,336 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242661
+2025-11-27 19:24:21,336 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242661\prompt.json
+2025-11-27 19:24:21,342 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242661
+2025-11-27 19:24:21,349 - InternAgent-task_1764242661 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - InternAgent interface initialized
+2025-11-27 19:24:21,376 - InternAgent-API - INFO - Starting idea generation for task: task_1764242661
+2025-11-27 19:24:21,378 - InternAgent-task_1764242661 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242661
+2025-11-27 19:24:21,381 - InternAgent-task_1764242661 - INFO - InternAgent system started successfully
+2025-11-27 19:24:21,381 - InternAgent-task_1764242661 - INFO - Created new session session_1764242661 for task: Your task is to propose a FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity method. You can refer to advanced FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity information, papers, etc.
+2025-11-27 19:24:21,394 - InternAgent-task_1764242661 - INFO - Created session session_1764242661: Your task is to propose a FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity method. You can refer to advanced FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity information, papers, etc.
+2025-11-27 19:24:21,394 - InternAgent-task_1764242661 - INFO - Session created: session_1764242661
+2025-11-27 19:24:21,397 - InternAgent-task_1764242661 - INFO - InternAgent system started successfully
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Running session session_1764242661, iteration 0
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Session session_1764242661: System -> Idea Innovation Agent
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242661
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242661
+2025-11-27 19:24:21,409 - internagent.mas.agents.generation_agent - ERROR - Default: No reference Code, simple idea-gen
+2025-11-27 19:24:24,065 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242661
+2025-11-27 19:24:24,066 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:24:24,082 - InternAgent-task_1764242661 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242661
+2025-11-27 19:24:24,086 - InternAgent-task_1764242661 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:24:30,032 - InternAgent-task_1764242661 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242661
+2025-11-27 19:24:30,044 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Assessment Agent -> Survey Agent
+2025-11-27 19:24:30,103 - InternAgent-task_1764242661 - INFO - Survey Agent: Starting literature gathering for session session_1764242661
+2025-11-27 19:24:32,115 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: meta-learning OR transfer learning OR design space exploration AND System on Chip OR SoC
+2025-11-27 19:24:32,120 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: meta-learning OR transfer learning OR design space exploration AND System on Chip OR SoC
+2025-11-27 19:24:33,994 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST meta-learning OR transfer learning OR design space exploration AND System on Chip OR SoC success!
+2025-11-27 19:24:34,063 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:24:34,158 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: adaptive exploration OR automated exploration AND design space OR domain specific architectures OR domain specific hardware
+2025-11-27 19:24:34,160 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: adaptive exploration OR automated exploration AND design space OR domain specific architectures OR domain specific hardware
+2025-11-27 19:24:36,361 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST adaptive exploration OR automated exploration AND design space OR domain specific architectures OR domain specific hardware success!
+2025-11-27 19:24:36,376 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:24:38,844 - internagent.mas.tools.literature_search - INFO - Searching PubMed for: FARSI OR design space exploration framework OR optimization OR performance AND complex systems OR embedded systems
+2025-11-27 19:24:38,846 - internagent.mas.tools.literature_search - INFO - Searching Semantic Scholar for: FARSI OR design space exploration framework OR optimization OR performance AND complex systems OR embedded systems
+2025-11-27 19:24:40,892 - internagent.mas.tools.literature_search - INFO - arXiv REQUEST FARSI OR design space exploration framework OR optimization OR performance AND complex systems OR embedded systems success!
+2025-11-27 19:24:40,945 - internagent.mas.tools.literature_search - INFO - Get 3 papers from arXiv
+2025-11-27 19:24:50,648 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:51,657 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 9
+2025-11-27 19:24:52,071 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:53,079 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 8
+2025-11-27 19:24:53,401 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:54,398 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 7
+2025-11-27 19:24:54,876 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:55,884 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 6
+2025-11-27 19:24:56,278 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:57,293 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 5
+2025-11-27 19:24:57,850 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:24:58,872 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 4
+2025-11-27 19:24:59,348 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:25:00,376 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 3
+2025-11-27 19:25:00,782 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:25:01,890 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 2
+2025-11-27 19:25:02,318 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:25:03,331 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 1
+2025-11-27 19:25:03,753 - internagent.mas.models.openai_model - ERROR - Error generating response from OpenAI: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:25:04,767 - internagent.mas.agents.base_agent - WARNING - Agent ScholarAgent model call failed: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]. Retries left: 0
+2025-11-27 19:25:04,767 - internagent.mas.agents.scholar_agent - ERROR - Error generating relevance summary: Agent ScholarAgent failed after max retries: Error code: 400 - [{'error': {'code': 400, 'message': 'Value is not a string: null', 'status': 'INVALID_ARGUMENT'}}]
+2025-11-27 19:25:04,767 - InternAgent-task_1764242661 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242661
+2025-11-27 19:25:04,772 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:25:04,818 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242661
+2025-11-27 19:25:14,111 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242661
+2025-11-27 19:25:14,113 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:25:14,152 - InternAgent-task_1764242661 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242661
+2025-11-27 19:25:14,157 - internagent.mas.agents.ranking_agent - INFO - Ranking 3 hypotheses in 1 batches
+2025-11-27 19:25:18,506 - openai._base_client - INFO - Retrying request to /chat/completions in 0.380533 seconds
+2025-11-27 19:25:23,827 - InternAgent-task_1764242661 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242661
+2025-11-27 19:25:23,827 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Assessment Agent -> System
+2025-11-27 19:25:23,839 - InternAgent-task_1764242661 - INFO - Session session_1764242661 is awaiting feedback
+2025-11-27 19:25:23,843 - InternAgent-task_1764242661 - INFO - Session is awaiting feedback, pausing execution
+2025-11-27 19:25:23,849 - InternAgent-API - INFO - Task task_1764242661 is awaiting user feedback

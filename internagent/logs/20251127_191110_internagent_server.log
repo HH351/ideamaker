@@ -1,0 +1,39 @@
+2025-11-27 19:11:54,178 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764241914
+2025-11-27 19:11:54,184 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764241914\prompt.json
+2025-11-27 19:11:54,186 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764241914
+2025-11-27 19:11:54,192 - InternAgent-task_1764241914 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:11:54,339 - InternAgent-task_1764241914 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:11:54,342 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,339 - internagent.mas.models.openai_model - INFO - OpenAI client initialized with model: gemini-2.5-flash-lite via https://generativelanguage.googleapis.com/v1beta/openai
+2025-11-27 19:11:58,351 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: generation with provider: openai
+2025-11-27 19:11:58,351 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,351 - internagent.mas.agents.survey_agent - INFO - Paper survey tool initialized successfully
+2025-11-27 19:11:58,351 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: survey with provider: openai
+2025-11-27 19:11:58,351 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,355 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: reflection with provider: openai
+2025-11-27 19:11:58,355 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,355 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: evolution with provider: openai
+2025-11-27 19:11:58,355 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,355 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: ranking with provider: openai
+2025-11-27 19:11:58,355 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 19:11:58,355 - internagent.mas.agents.scholar_agent - INFO - Literature search tool initialized successfully
+2025-11-27 19:11:58,355 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: scholar with provider: openai
+2025-11-27 19:11:58,355 - InternAgent-task_1764241914 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:11:58,370 - InternAgent-task_1764241914 - INFO - InternAgent interface initialized
+2025-11-27 19:11:58,370 - InternAgent-API - INFO - Starting idea generation for task: task_1764241914
+2025-11-27 19:11:58,370 - InternAgent-task_1764241914 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764241914
+2025-11-27 19:11:58,418 - InternAgent-task_1764241914 - INFO - InternAgent system started successfully
+2025-11-27 19:11:58,418 - InternAgent-API - ERROR - Task task_1764241914 failed
+Traceback (most recent call last):
+  File "D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\api_server.py", line 302, in run_idea_generation_task
+    result = await idea_generator.generate_ideas()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\internagent\stage_api.py", line 137, in generate_ideas
+    await self.load_task()
+  File "D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\internagent\stage_api.py", line 40, in load_task
+    params = json.load(f)
+             ^^^^^^^^^^^^
+  File "D:\tools\Anaconda\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+                 ^^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xaf in position 548: illegal multibyte sequence

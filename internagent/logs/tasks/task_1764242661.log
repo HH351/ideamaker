@@ -1,0 +1,31 @@
+2025-11-27 19:24:21,349 - InternAgent-task_1764242661 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 19:24:21,367 - InternAgent-task_1764242661 - INFO - InternAgent interface initialized
+2025-11-27 19:24:21,378 - InternAgent-task_1764242661 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764242661
+2025-11-27 19:24:21,381 - InternAgent-task_1764242661 - INFO - InternAgent system started successfully
+2025-11-27 19:24:21,381 - InternAgent-task_1764242661 - INFO - Created new session session_1764242661 for task: Your task is to propose a FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity method. You can refer to advanced FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity information, papers, etc.
+2025-11-27 19:24:21,394 - InternAgent-task_1764242661 - INFO - Created session session_1764242661: Your task is to propose a FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity method. You can refer to advanced FARSI An Early stage Design Space Exploration Framework to Tame the Domain specific System on chip Complexity information, papers, etc.
+2025-11-27 19:24:21,394 - InternAgent-task_1764242661 - INFO - Session created: session_1764242661
+2025-11-27 19:24:21,397 - InternAgent-task_1764242661 - INFO - InternAgent system started successfully
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Running session session_1764242661, iteration 0
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Session session_1764242661: System -> Idea Innovation Agent
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Starting idea generation for session session_1764242661
+2025-11-27 19:24:21,399 - InternAgent-task_1764242661 - INFO - Survey Agent: Conduct in-depth literature research on task session_1764242661
+2025-11-27 19:24:24,065 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Generated 1 ideas for session session_1764242661
+2025-11-27 19:24:24,066 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:24:24,082 - InternAgent-task_1764242661 - INFO - Assessment Agent: Starting reflection and critique for session session_1764242661
+2025-11-27 19:24:24,086 - InternAgent-task_1764242661 - INFO - No feedback needed in the initial iteration
+2025-11-27 19:24:30,032 - InternAgent-task_1764242661 - INFO - Assessment Agent: Completed reflection and critique for 1 ideas in session session_1764242661
+2025-11-27 19:24:30,044 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Assessment Agent -> Survey Agent
+2025-11-27 19:24:30,103 - InternAgent-task_1764242661 - INFO - Survey Agent: Starting literature gathering for session session_1764242661
+2025-11-27 19:25:04,767 - InternAgent-task_1764242661 - INFO - Survey Agent: Completed literature gathering for 1 ideas in session session_1764242661
+2025-11-27 19:25:04,772 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Survey Agent -> Idea Innovation Agent
+2025-11-27 19:25:04,818 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Starting idea evolution for session session_1764242661
+2025-11-27 19:25:14,111 - InternAgent-task_1764242661 - INFO - Idea Innovation Agent: Evolved 3 ideas from 1 parent ideas in session session_1764242661
+2025-11-27 19:25:14,113 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Idea Innovation Agent -> Assessment Agent
+2025-11-27 19:25:14,152 - InternAgent-task_1764242661 - INFO - Assessment Agent: Starting idea ranking and scoring for session session_1764242661
+2025-11-27 19:25:23,827 - InternAgent-task_1764242661 - INFO - Assessment Agent: Completed ranking of 3 ideas, selected top 1 for session session_1764242661
+2025-11-27 19:25:23,827 - InternAgent-task_1764242661 - INFO - Session session_1764242661: Assessment Agent -> System
+2025-11-27 19:25:23,839 - InternAgent-task_1764242661 - INFO - Session session_1764242661 is awaiting feedback
+2025-11-27 19:25:23,843 - InternAgent-task_1764242661 - INFO - Session is awaiting feedback, pausing execution

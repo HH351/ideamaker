@@ -1,0 +1,94 @@
+# Default configuration for InternAgent
+# This file is loaded when no specific config path is provided
+
+version: "1.0.0"
+
+# Model Providers Configuration
+models:
+  default_provider: "openai"
+
+  openai:
+    model_name: "gemini-2.5-flash-lite"
+    api_key: "AIzaSyBMFzxu7uA39Q6K_m43JueMmI1e7wKUWBI"  # Set via environment variable OPENAI_API_KEY
+    max_tokens: 4096
+    temperature: 0.7
+
+  openrouter:
+    model_name: "google/gemini-2.0-flash-exp:free"
+    api_key: "sk-QFq0XpPzUCluu3PMnSStQPdrEpD2fW80NoLHakTc5zjFaVdK"  # Set via environment variable OPENROUTER_API_KEY
+    max_tokens: 4096
+    temperature: 0.7
+
+  gemini:
+    model_name: "gemini-2.5-flash-lite"
+    api_key: "AIzaSyBFJ9iGSq6xaxgxP1n7YyYB5fDmn5IYJ1U"  # Set via environment variable GEMINI_API_KEY
+    max_tokens: 4096
+    temperature: 0.7
+
+# Agent Configuration
+agents:
+  # Idea Generation Agent
+  generation:
+    model_provider: "openai"
+    generation_count: 1
+    creativity: 0.7
+    do_survey: true
+    temperature: 0.9
+
+  # Survey Agent (for literature search)
+  survey:
+    model_provider: "openai"
+    max_papers: 3
+
+  # Reflection Agent (for critique and analysis)
+  reflection:
+    model_provider: "openai"
+
+  # Evolution Agent (for idea evolution)
+  evolution:
+    model_provider: "openai"
+    creativity_level: 0.6
+    temperature: 0.8
+    evolution_count: 3
+
+  # Ranking Agent (for idea scoring)
+  ranking:
+    model_provider: "openai"
+    criteria:
+      novelty: 0.3
+      feasibility: 0.4
+      impact: 0.2
+      clarity: 0.1
+
+  # Scholar Agent (for literature search and relevance)
+  scholar:
+    model_provider: "openai"
+    search_depth: "moderate"
+    max_papers: 10
+    temperature: 0.6
+
+# Workflow Configuration
+workflow:
+  max_iterations: 2
+  top_ideas_count: 1
+  top_ideas_evo: true
+  max_concurrent_tasks: 5
+
+# Memory/Storage Configuration
+memory:
+  backend: "file_system"  # Options: file_system, in_memory
+  file_dir: "results"
+
+# External Tools Configuration
+tools:
+  # Web Search
+  web_search:
+    enabled: true
+    provider: "google"
+    api_key: "AIzaSyAmtwH7hz58_WlxxWnRPCirAvuPr9PA-uI"  # Set via environment variable SEARCH_API_KEY
+    max_results: 3
+
+  # Literature Search
+  literature_search:
+    semantic_scholar_key: "ASa8gLYvamYLmREBZiXS3ObInRxhlQ28ZrDgdbZg"  # Set via environment variable SS_API_KEY
+    max_results: 3

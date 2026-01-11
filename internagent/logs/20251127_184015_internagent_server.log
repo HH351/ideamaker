@@ -1,0 +1,37 @@
+2025-11-27 18:40:50,331 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240050
+2025-11-27 18:40:50,352 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240050\prompt.json
+2025-11-27 18:40:50,370 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240050
+2025-11-27 18:40:50,408 - InternAgent-task_1764240050 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 18:40:50,748 - InternAgent-task_1764240050 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 18:40:50,759 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.models.openai_model - INFO - OpenAI client initialized with model: gemini-2.5-flash-lite via https://generativelanguage.googleapis.com/v1beta/openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: generation with provider: openai
+2025-11-27 18:40:52,451 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.survey_agent - INFO - Paper survey tool initialized successfully
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: survey with provider: openai
+2025-11-27 18:40:52,451 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: reflection with provider: openai
+2025-11-27 18:40:52,451 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: evolution with provider: openai
+2025-11-27 18:40:52,451 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: ranking with provider: openai
+2025-11-27 18:40:52,451 - internagent.mas.models.model_factory - INFO - Using fallback config for provider openai
+2025-11-27 18:40:52,451 - internagent.mas.agents.scholar_agent - INFO - Literature search tool initialized successfully
+2025-11-27 18:40:52,451 - internagent.mas.agents.agent_factory - INFO - Created agent instance of type: scholar with provider: openai
+2025-11-27 18:40:52,451 - InternAgent-task_1764240050 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 18:40:52,451 - InternAgent-task_1764240050 - INFO - InternAgent interface initialized
+2025-11-27 18:40:52,451 - InternAgent-API - INFO - Starting idea generation for task: task_1764240050
+2025-11-27 18:40:52,451 - InternAgent-task_1764240050 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240050
+2025-11-27 18:40:52,488 - InternAgent-task_1764240050 - INFO - InternAgent system started successfully
+2025-11-27 18:40:52,489 - InternAgent-API - INFO - Task task_1764240050 failed: 'gbk' codec can't decode byte 0x97 in position 566: illegal multibyte sequence
+2025-11-27 18:47:31,160 - InternAgent-API - INFO - User (task_id) directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240451
+2025-11-27 18:47:31,164 - InternAgent-API - INFO - Created prompt.json at D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240451\prompt.json
+2025-11-27 18:47:31,164 - InternAgent-API - INFO - Output directory ensured: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240451
+2025-11-27 18:47:31,164 - InternAgent-task_1764240451 - INFO - Attempting to load config from: config/idea_generator_config.yaml
+2025-11-27 18:47:31,193 - InternAgent-task_1764240451 - INFO - Successfully loaded YAML config with keys: ['version', 'models', 'agents', 'workflow', 'memory', 'tools']
+2025-11-27 18:47:31,193 - InternAgent-task_1764240451 - INFO - OrchestrationAgent initialized with max_iterations=2, top_ideas_count=1
+2025-11-27 18:47:31,193 - InternAgent-task_1764240451 - INFO - InternAgent interface initialized
+2025-11-27 18:47:31,193 - InternAgent-API - INFO - Starting idea generation for task: task_1764240451
+2025-11-27 18:47:31,206 - InternAgent-task_1764240451 - INFO - Creating research session for: D:\postgraduate\2\work\EasyResearch\easy_research\agents\paperideamaker\InternAgent\results\AutoAnything\task_1764240451
+2025-11-27 18:47:31,210 - InternAgent-task_1764240451 - INFO - InternAgent system started successfully
+2025-11-27 18:47:31,210 - InternAgent-API - INFO - Task task_1764240451 failed: 'gbk' codec can't decode byte 0x82 in position 557: illegal multibyte sequence

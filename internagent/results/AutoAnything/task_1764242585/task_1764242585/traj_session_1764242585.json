@@ -1,0 +1,494 @@
+{
+  "id": "session_1764242585",
+  "task": {
+    "id": "task_1764242585",
+    "description": "Your task is to propose a Cost Performance Co Optimization for the Chiplet Era method. You can refer to advanced Cost Performance Co Optimization for the Chiplet Era information, papers, etc.",
+    "domain": "Cost Performance Co Optimization for the Chiplet Era",
+    "constraints": [
+      "\u7ed9\u6211\u7075\u611f"
+    ],
+    "background": "Cost Performance Co Optimization for the Chiplet Era",
+    "ref_code_path": "",
+    "created_at": "2025-11-27T19:23:05.310546"
+  },
+  "ideas": [
+    {
+      "id": "idea_1764242588_0",
+      "text": "Hypothesis: Dynamic chiplet re-allocation based on real-time workload characterization and predicted performance degradation can optimize cost-performance by minimizing underutilized chiplet resources and preventing premature obsolescence of less efficient chiplets within a heterogeneous chiplet system.",
+      "score": 0.0,
+      "rationale": "Current chiplet co-optimization often relies on static configurations or coarse-grained workload matching. This hypothesis proposes a novel dynamic approach. By continuously monitoring workload profiles (e.g., CPU-bound, memory-bound, AI-accelerator intensive) and using predictive analytics to forecast the performance decay of individual chiplets (due to thermal throttling, wear-out, etc.), the system can intelligently shift tasks to more suitable or less degraded chiplets. This predictive re-allocation would prevent expensive, high-performance chiplets from being underutilized on simpler tasks and offload critical workloads from aging chiplets before they cause significant performance bottlenecks. This proactive management can extend the effective lifespan of the entire chiplet system and reduce the need for over-provisioning, thereby improving cost-performance.",
+      "baseline_summary": "The baseline information provided is a single phrase: 'Cost Performance Co Optimization for the Chiplet Era'. This offers no specific details about existing methods or challenges, making it impossible to summarize a baseline approach. Therefore, the hypotheses generated are based on general knowledge of chiplet architectures and optimization principles, aiming to introduce novelty beyond a hypothetical, unspecified baseline.",
+      "critiques": [
+        {
+          "category": "Testability",
+          "point": "The hypothesis relies on 'predicted performance degradation' and 'predicted performance decay' without specifying how these predictions will be made, what metrics will be used, or how they will be validated. This makes the core predictive mechanism difficult to empirically test.",
+          "severity": "major"
+        },
+        {
+          "category": "Scientific Plausibility",
+          "point": "While dynamic re-allocation is plausible, the idea of 'preventing premature obsolescence of less efficient chiplets' through re-allocation might be a stretch. Re-allocation can mitigate performance issues, but true obsolescence due to fundamental design limitations or wear-out may not be fully preventable by software-level task shifting.",
+          "severity": "moderate"
+        },
+        {
+          "category": "Logical Consistency",
+          "point": "The hypothesis suggests minimizing underutilized chiplet resources and preventing premature obsolescence. However, dynamic re-allocation itself could introduce overhead (e.g., communication between chiplets, re-configuration time) that might offset some of the gains or even lead to temporary underutilization during transitions. The interplay between these costs and benefits needs to be explicitly considered for full logical consistency.",
+          "severity": "moderate"
+        },
+        {
+          "category": "Novelty",
+          "point": "While the combination of real-time workload characterization and performance degradation prediction for dynamic chiplet re-allocation is promising, the concept of dynamic resource management in heterogeneous computing systems is not entirely new. Existing research may explore similar principles for CPU/GPU scheduling or cloud resource allocation. The novelty hinges heavily on the *specific* mechanisms for chiplet characterization, prediction, and re-allocation.",
+          "severity": "moderate"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "literature",
+          "title": "MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures",
+          "authors": "Lukas Pfromm, Alish Kanani, Harsh Sharma...",
+          "year": 2024,
+          "content": "Rapidly evolving artificial intelligence and machine learning applications require ever-increasing computational capabilities, while monolithic 2D design technologies approach their limits. Heterogeneous integration of smaller chiplets using a 2.5D silicon interposer and 3D packaging has emerged as a promising paradigm to address this limit and meet performance demands. These approaches offer a significant cost reduction and higher manufacturing yield than monolithic 2D integrated circuits. However, the compact arrangement and high compute density exacerbate the thermal management challenges, potentially compromising performance. Addressing these thermal modeling challenges is critical, especially as system sizes grow and different design stages require varying levels of accuracy and speed. Since no single thermal modeling technique meets all these needs, this paper introduces MFIT, a range of multi-fidelity thermal models that effectively balance accuracy and speed. These multi-fidelity models can enable efficient design space exploration and runtime thermal management. Our extensive testing on systems with 16, 36, and 64 2.5D integrated chiplets and 16x3 3D integrated chiplets demonstrates that these models can reduce execution times from days to mere seconds and milliseconds with negligible loss in accuracy.",
+          "relevance": "This paper directly addresses multi-chiplet architectures and thermal management, which is crucial for heterogeneous chiplet systems. It introduces multi-fidelity thermal models for efficient design space exploration and runtime thermal management, aligning with the hypothesis's goal of optimizing performance in chiplet systems. The concept of runtime thermal management relates to dynamic resource allocation. [Supports]",
+          "relevance_score": 0.9,
+          "url": "https://arxiv.org/abs/2410.09188v4",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Chiplet-Based RISC-V SoC with Modular AI Acceleration",
+          "authors": "Suhas Suresh Bharadwaj, Prerana Ramkumar",
+          "year": 2025,
+          "content": "Achieving high performance, energy efficiency, and cost-effectiveness while maintaining architectural flexibility is a critical challenge in the development and deployment of edge AI devices. Monolithic SoC designs struggle with this complex balance mainly due to low manufacturing yields (below 16%) at advanced 360 mm^2 process nodes. This paper presents a novel chiplet-based RISC-V SoC architecture that addresses these limitations through modular AI acceleration and intelligent system level optimization. Our proposed design integrates 4 different key innovations in a 30mm x 30mm silicon interposer: adaptive cross-chiplet Dynamic Voltage and Frequency Scaling (DVFS); AI-aware Universal Chiplet Interconnect Express (UCIe) protocol extensions featuring streaming flow control units and compression-aware transfers; distributed cryptographic security across heterogeneous chiplets; and intelligent sensor-driven load migration. The proposed architecture integrates a 7nm RISC-V CPU chiplet with dual 5nm AI accelerators (15 TOPS INT8 each), 16GB HBM3 memory stacks, and dedicated power management controllers. Experimental results across industry standard benchmarks like MobileNetV2, ResNet-50 and real-time video processing demonstrate significant performance improvements. The AI-optimized configuration achieves ~14.7% latency reduction, 17.3% throughput improvement, and 16.2% power reduction compared to previous basic chiplet implementations. These improvements collectively translate to a 40.1% efficiency gain corresponding to ~3.5 mJ per MobileNetV2 inference (860 mW/244 images/s), while maintaining sub-5ms real-time capability across all experimented workloads. These performance upgrades demonstrate that modular chiplet designs can achieve near-monolithic computational density while enabling cost efficiency, scalability and upgradeability, crucial for next-generation edge AI device applications.",
+          "relevance": "This paper proposes a chiplet-based RISC-V SoC with modular AI acceleration and 'intelligent system level optimization,' including adaptive DVFS and 'intelligent sensor-driven load migration.' Load migration is a form of dynamic re-allocation based on workload, and adaptive DVFS relates to optimizing resource utilization. This aligns well with the hypothesis's core concepts of dynamic re-allocation and optimizing performance/efficiency. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2509.18355v3",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Floorplet: Performance-aware Floorplan Framework for Chiplet Integration",
+          "authors": "Shixin Chen, Shanyi Li, Zhen Zhuang...",
+          "year": 2023,
+          "content": "A chiplet is an integrated circuit that encompasses a well-defined subset of an overall system's functionality. In contrast to traditional monolithic system-on-chips (SoCs), chiplet-based architecture can reduce costs and increase reusability, representing a promising avenue for continuing Moore's Law. Despite the advantages of multi-chiplet architectures, floorplan design in a chiplet-based architecture has received limited attention. Conflicts between cost and performance necessitate a trade-off in chiplet floorplan design since additional latency introduced by advanced packaging can decrease performance. Consequently, balancing power, performance, cost, area, and reliability is of paramount importance. To address this challenge, we propose Floorplet, a framework comprising simulation tools for performance reporting and comprehensive models for cost and reliability optimization. Our framework employs the open-source Gem5 simulator to establish the relationship between performance and floorplan for the first time, guiding the floorplan optimization of multi-chiplet architecture. The experimental results show that our framework decreases inter-chiplet communication costs by 24.81%.",
+          "relevance": "Paper 2 introduces Floorplet, a performance-aware floorplan framework for chiplet integration. It explicitly addresses the trade-off between cost and performance in chiplet architectures, and proposes a framework for optimizing floorplans considering power, performance, cost, area, and reliability. It uses simulation to establish the relationship between performance and floorplan, aiming to decrease inter-chiplet communication costs, which aligns with optimizing resource utilization and performance in a chiplet system. However, it doesn't explicitly detail dynamic re-allocation or predicted performance degradation. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2308.01672v2",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer",
+          "authors": "Harsh Sharma, Janardhan Rao Doppa, Umit Y. Ogras...",
+          "year": 2025,
+          "content": "Multi-chiplet architectures enabled by glass interposer offer superior electrical performance, enable higher bus widths due to reduced crosstalk, and have lower capacitance in the redistribution layer than current silicon interposer-based systems. These advantages result in lower energy per bit, higher communication frequencies, and extended interconnect range. However, deformation of the package (warpage) in glass interposer-based systems becomes a critical challenge as system size increases, leading to severe mechanical stress and reliability concerns. Beyond a certain size, conventional packaging techniques fail to manage warpage effectively, necessitating new approaches to mitigate warpage induced bending with scalable performance for glass interposer based multi-chiplet systems. To address these inter-twined challenges, we propose a thermal-, warpage-, and performance-aware design framework that employs architecture and packaging co-optimization. The proposed framework disintegrates the surface and embedded chiplets to balance conflicting design objectives, ensuring optimal trade-offs between performance, power, and structural reliability. Our experiments demonstrate that optimized multi-chiplet architectures from our design framework achieve up to 64.7% performance improvement and 40% power reduction compared to traditional 2.5D systems to execute deep neural network workloads with lower fabrication costs.",
+          "relevance": "Paper 3 proposes a design framework for high-performance and thermally feasible multi-chiplet architectures. It focuses on co-optimization of architecture and packaging to balance conflicting objectives like performance, power, and structural reliability, aiming for performance improvement and power reduction. While it doesn't directly address dynamic re-allocation or workload characterization, its focus on optimizing multi-chiplet systems for performance and efficiency, especially for specific workloads like deep neural networks, is highly relevant to the hypothesis's goal of optimizing cost-performance by improving efficiency and longevity. [Supports]",
+          "relevance_score": 0.7,
+          "url": "https://arxiv.org/abs/2507.18040v1",
+          "doi": ""
+        }
+      ],
+      "refine_evidence": [],
+      "iteration": 0,
+      "scores": {},
+      "references": [
+        {
+          "title": "MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures",
+          "authors": [
+            "Lukas Pfromm",
+            "Alish Kanani",
+            "Harsh Sharma",
+            "Parth Solanki",
+            "Eric Tervo",
+            "Jaehyun Park",
+            "Janardhan Rao Doppa",
+            "Partha Pratim Pande",
+            "Umit Y. Ogras"
+          ],
+          "year": 2024,
+          "journal": "arXiv",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2410.09188v4",
+          "citation": "Lukas Pfromm et al. (2024). MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures. arXiv,"
+        },
+        {
+          "title": "Chiplet-Based RISC-V SoC with Modular AI Acceleration",
+          "authors": [
+            "Suhas Suresh Bharadwaj",
+            "Prerana Ramkumar"
+          ],
+          "year": 2025,
+          "journal": "arXiv",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2509.18355v3",
+          "citation": "Suhas Suresh Bharadwaj & Prerana Ramkumar. (2025). Chiplet-Based RISC-V SoC with Modular AI Acceleration. arXiv,"
+        },
+        {
+          "title": "Floorplet: Performance-aware Floorplan Framework for Chiplet Integration",
+          "authors": [
+            "Shixin Chen",
+            "Shanyi Li",
+            "Zhen Zhuang",
+            "Su Zheng",
+            "Zheng Liang",
+            "Tsung-Yi Ho",
+            "Bei Yu",
+            "Alberto L. Sangiovanni-Vincentelli"
+          ],
+          "year": 2023,
+          "journal": "arXiv",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2308.01672v2",
+          "citation": "Shixin Chen et al. (2023). Floorplet: Performance-aware Floorplan Framework for Chiplet Integration. arXiv,"
+        },
+        {
+          "title": "Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer",
+          "authors": [
+            "Harsh Sharma",
+            "Janardhan Rao Doppa",
+            "Umit Y. Ogras",
+            "Partha Pratim Pande"
+          ],
+          "year": 2025,
+          "journal": "arXiv",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2507.18040v1",
+          "citation": "Harsh Sharma et al. (2025). Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer. arXiv,"
+        },
+        {
+          "title": "Hecaton: Training Large Language Models with Scalable Chiplet Systems",
+          "authors": [
+            "Zongle Huang",
+            "Shupei Fan",
+            "Chen Tang",
+            "Xinyuan Lin",
+            "Shuwen Deng",
+            "Yongpan Liu"
+          ],
+          "year": 2024,
+          "journal": "arXiv",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2407.05784v2",
+          "citation": "Zongle Huang et al. (2024). Hecaton: Training Large Language Models with Scalable Chiplet Systems. arXiv,"
+        },
+        {
+          "title": "A self-similar sine-cosine fractal architecture for multiport interferometers.",
+          "authors": [
+            "Jasvith Raj Basani",
+            "Sri Krishna Vadlamani",
+            "Saumil Bandyopadhyay",
+            "Dirk R Englund",
+            "Ryan Hamerly"
+          ],
+          "year": 2023,
+          "journal": "Nanophotonics (Berlin, Germany)",
+          "doi": "10.1515/nanoph-2022-0525",
+          "url": null,
+          "citation": "Jasvith Raj Basani et al. (2023). A self-similar sine-cosine fractal architecture for multiport interferometers.. Nanophotonics (Berlin, Germany), doi:10.1515/nanoph-2022-0525"
+        },
+        {
+          "title": "Artificial intelligence in nursing: an integrative review of clinical and operational impacts.",
+          "authors": [
+            "Salwa Hassanein",
+            "Rabie Adel El Arab",
+            "Amany Abdrbo",
+            "Mohammad S Abu-Mahfouz",
+            "Mastoura Khames Farag Gaballah",
+            "Mohamed Mahmoud Seweid",
+            "Mohammed Almari",
+            "Husam Alzghoul"
+          ],
+          "year": 2025,
+          "journal": "Frontiers in digital health",
+          "doi": "10.3389/fdgth.2025.1552372",
+          "url": null,
+          "citation": "Salwa Hassanein et al. (2025). Artificial intelligence in nursing: an integrative review of clinical and operational impacts.. Frontiers in digital health, doi:10.3389/fdgth.2025.1552372"
+        },
+        {
+          "title": "Phase III Randomized Controlled Trial of eRAPID: eHealth Intervention During Chemotherapy.",
+          "authors": [
+            "Kate Absolom",
+            "Lorraine Warrington",
+            "Eleanor Hudson",
+            "Jenny Hewison",
+            "Carolyn Morris",
+            "Patricia Holch",
+            "Robert Carter",
+            "Andrea Gibson",
+            "Marie Holmes",
+            "Beverly Clayton",
+            "Zoe Rogers",
+            "Lucy McParland",
+            "Mark Conner",
+            "Liz Glidewell",
+            "Barbara Woroncow",
+            "Bryony Dawkins",
+            "Sarah Dickinson",
+            "Claire Hulme",
+            "Julia Brown",
+            "Galina Velikova"
+          ],
+          "year": 2021,
+          "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+          "doi": "10.1200/JCO.20.02015",
+          "url": null,
+          "citation": "Kate Absolom et al. (2021). Phase III Randomized Controlled Trial of eRAPID: eHealth Intervention During Chemotherapy.. Journal of clinical oncology : official journal of the American Society of Clinical Oncology, doi:10.1200/JCO.20.02015"
+        },
+        {
+          "title": "Layout Dependence Stress Investigation in through Glass via Interposer Architecture Using a Submodeling Simulation Technique and a Factorial Design Approach.",
+          "authors": [
+            "Shih-Hung Wang",
+            "Wensyang Hsu",
+            "Yan-Yu Liou",
+            "Pei-Chen Huang",
+            "Chang-Chun Lee"
+          ],
+          "year": 2023,
+          "journal": "Micromachines",
+          "doi": "10.3390/mi14081506",
+          "url": null,
+          "citation": "Shih-Hung Wang et al. (2023). Layout Dependence Stress Investigation in through Glass via Interposer Architecture Using a Submodeling Simulation Technique and a Factorial Design Approach.. Micromachines, doi:10.3390/mi14081506"
+        },
+        {
+          "title": "Performance of Genetic Algorithms in the Context of Software Model Refactoring",
+          "authors": [
+            "Vittorio Cortellessa",
+            "Daniele Di Pompeo",
+            "Michele Tucci"
+          ],
+          "year": 2023,
+          "journal": "arXiv",
+          "doi": "https://doi.org/10.1007/978-3-031-43185-2_16",
+          "url": "https://arxiv.org/abs/2308.13875v1",
+          "citation": "Vittorio Cortellessa et al. (2023). Performance of Genetic Algorithms in the Context of Software Model Refactoring. arXiv, doi:https://doi.org/10.1007/978-3-031-43185-2_16"
+        }
+      ],
+      "experimental_approach": "",
+      "detailed_ideas": {},
+      "method_details": {},
+      "refined_method_details": {},
+      "method_critiques": [],
+      "parent_id": null,
+      "generated_at": "2025-11-27T19:23:08.967506"
+    },
+    {
+      "id": "idea_1764242654_0_idea_1764242588_0",
+      "text": "Dynamic chiplet re-allocation, driven by real-time workload characterization and predictive models of chiplet thermal behavior and degradation (e.g., using multi-fidelity thermal models), can optimize cost-performance by minimizing underutilized chiplet resources and extending system lifespan, thereby reducing the need for over-provisioning.",
+      "score": 8.6,
+      "rationale": "This evolved hypothesis directly addresses the testability critique by specifying the type of predictive models (thermal behavior and degradation) and referencing relevant evidence (multi-fidelity thermal models). It also softens the 'premature obsolescence' claim to the more verifiable 'extending system lifespan' and clarifies that the goal is to reduce the *need for over-provisioning*, which is a direct cost-performance metric. The mention of thermal models directly links to relevant literature.",
+      "baseline_summary": "The baseline information provided is a single phrase: 'Cost Performance Co Optimization for the Chiplet Era'. This offers no specific details about existing methods or challenges, making it impossible to summarize a baseline approach. Therefore, the hypotheses generated are based on general knowledge of chiplet architectures and optimization principles, aiming to introduce novelty beyond a hypothetical, unspecified baseline.",
+      "critiques": [],
+      "evidence": [
+        {
+          "source": "literature",
+          "title": "MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures",
+          "authors": "Lukas Pfromm, Alish Kanani, Harsh Sharma...",
+          "year": 2024,
+          "content": "Rapidly evolving artificial intelligence and machine learning applications require ever-increasing computational capabilities, while monolithic 2D design technologies approach their limits. Heterogeneous integration of smaller chiplets using a 2.5D silicon interposer and 3D packaging has emerged as a promising paradigm to address this limit and meet performance demands. These approaches offer a significant cost reduction and higher manufacturing yield than monolithic 2D integrated circuits. However, the compact arrangement and high compute density exacerbate the thermal management challenges, potentially compromising performance. Addressing these thermal modeling challenges is critical, especially as system sizes grow and different design stages require varying levels of accuracy and speed. Since no single thermal modeling technique meets all these needs, this paper introduces MFIT, a range of multi-fidelity thermal models that effectively balance accuracy and speed. These multi-fidelity models can enable efficient design space exploration and runtime thermal management. Our extensive testing on systems with 16, 36, and 64 2.5D integrated chiplets and 16x3 3D integrated chiplets demonstrates that these models can reduce execution times from days to mere seconds and milliseconds with negligible loss in accuracy.",
+          "relevance": "This paper directly addresses multi-chiplet architectures and thermal management, which is crucial for heterogeneous chiplet systems. It introduces multi-fidelity thermal models for efficient design space exploration and runtime thermal management, aligning with the hypothesis's goal of optimizing performance in chiplet systems. The concept of runtime thermal management relates to dynamic resource allocation. [Supports]",
+          "relevance_score": 0.9,
+          "url": "https://arxiv.org/abs/2410.09188v4",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Chiplet-Based RISC-V SoC with Modular AI Acceleration",
+          "authors": "Suhas Suresh Bharadwaj, Prerana Ramkumar",
+          "year": 2025,
+          "content": "Achieving high performance, energy efficiency, and cost-effectiveness while maintaining architectural flexibility is a critical challenge in the development and deployment of edge AI devices. Monolithic SoC designs struggle with this complex balance mainly due to low manufacturing yields (below 16%) at advanced 360 mm^2 process nodes. This paper presents a novel chiplet-based RISC-V SoC architecture that addresses these limitations through modular AI acceleration and intelligent system level optimization. Our proposed design integrates 4 different key innovations in a 30mm x 30mm silicon interposer: adaptive cross-chiplet Dynamic Voltage and Frequency Scaling (DVFS); AI-aware Universal Chiplet Interconnect Express (UCIe) protocol extensions featuring streaming flow control units and compression-aware transfers; distributed cryptographic security across heterogeneous chiplets; and intelligent sensor-driven load migration. The proposed architecture integrates a 7nm RISC-V CPU chiplet with dual 5nm AI accelerators (15 TOPS INT8 each), 16GB HBM3 memory stacks, and dedicated power management controllers. Experimental results across industry standard benchmarks like MobileNetV2, ResNet-50 and real-time video processing demonstrate significant performance improvements. The AI-optimized configuration achieves ~14.7% latency reduction, 17.3% throughput improvement, and 16.2% power reduction compared to previous basic chiplet implementations. These improvements collectively translate to a 40.1% efficiency gain corresponding to ~3.5 mJ per MobileNetV2 inference (860 mW/244 images/s), while maintaining sub-5ms real-time capability across all experimented workloads. These performance upgrades demonstrate that modular chiplet designs can achieve near-monolithic computational density while enabling cost efficiency, scalability and upgradeability, crucial for next-generation edge AI device applications.",
+          "relevance": "This paper proposes a chiplet-based RISC-V SoC with modular AI acceleration and 'intelligent system level optimization,' including adaptive DVFS and 'intelligent sensor-driven load migration.' Load migration is a form of dynamic re-allocation based on workload, and adaptive DVFS relates to optimizing resource utilization. This aligns well with the hypothesis's core concepts of dynamic re-allocation and optimizing performance/efficiency. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2509.18355v3",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Floorplet: Performance-aware Floorplan Framework for Chiplet Integration",
+          "authors": "Shixin Chen, Shanyi Li, Zhen Zhuang...",
+          "year": 2023,
+          "content": "A chiplet is an integrated circuit that encompasses a well-defined subset of an overall system's functionality. In contrast to traditional monolithic system-on-chips (SoCs), chiplet-based architecture can reduce costs and increase reusability, representing a promising avenue for continuing Moore's Law. Despite the advantages of multi-chiplet architectures, floorplan design in a chiplet-based architecture has received limited attention. Conflicts between cost and performance necessitate a trade-off in chiplet floorplan design since additional latency introduced by advanced packaging can decrease performance. Consequently, balancing power, performance, cost, area, and reliability is of paramount importance. To address this challenge, we propose Floorplet, a framework comprising simulation tools for performance reporting and comprehensive models for cost and reliability optimization. Our framework employs the open-source Gem5 simulator to establish the relationship between performance and floorplan for the first time, guiding the floorplan optimization of multi-chiplet architecture. The experimental results show that our framework decreases inter-chiplet communication costs by 24.81%.",
+          "relevance": "Paper 2 introduces Floorplet, a performance-aware floorplan framework for chiplet integration. It explicitly addresses the trade-off between cost and performance in chiplet architectures, and proposes a framework for optimizing floorplans considering power, performance, cost, area, and reliability. It uses simulation to establish the relationship between performance and floorplan, aiming to decrease inter-chiplet communication costs, which aligns with optimizing resource utilization and performance in a chiplet system. However, it doesn't explicitly detail dynamic re-allocation or predicted performance degradation. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2308.01672v2",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer",
+          "authors": "Harsh Sharma, Janardhan Rao Doppa, Umit Y. Ogras...",
+          "year": 2025,
+          "content": "Multi-chiplet architectures enabled by glass interposer offer superior electrical performance, enable higher bus widths due to reduced crosstalk, and have lower capacitance in the redistribution layer than current silicon interposer-based systems. These advantages result in lower energy per bit, higher communication frequencies, and extended interconnect range. However, deformation of the package (warpage) in glass interposer-based systems becomes a critical challenge as system size increases, leading to severe mechanical stress and reliability concerns. Beyond a certain size, conventional packaging techniques fail to manage warpage effectively, necessitating new approaches to mitigate warpage induced bending with scalable performance for glass interposer based multi-chiplet systems. To address these inter-twined challenges, we propose a thermal-, warpage-, and performance-aware design framework that employs architecture and packaging co-optimization. The proposed framework disintegrates the surface and embedded chiplets to balance conflicting design objectives, ensuring optimal trade-offs between performance, power, and structural reliability. Our experiments demonstrate that optimized multi-chiplet architectures from our design framework achieve up to 64.7% performance improvement and 40% power reduction compared to traditional 2.5D systems to execute deep neural network workloads with lower fabrication costs.",
+          "relevance": "Paper 3 proposes a design framework for high-performance and thermally feasible multi-chiplet architectures. It focuses on co-optimization of architecture and packaging to balance conflicting objectives like performance, power, and structural reliability, aiming for performance improvement and power reduction. While it doesn't directly address dynamic re-allocation or workload characterization, its focus on optimizing multi-chiplet systems for performance and efficiency, especially for specific workloads like deep neural networks, is highly relevant to the hypothesis's goal of optimizing cost-performance by improving efficiency and longevity. [Supports]",
+          "relevance_score": 0.7,
+          "url": "https://arxiv.org/abs/2507.18040v1",
+          "doi": ""
+        }
+      ],
+      "refine_evidence": [],
+      "iteration": 1,
+      "scores": {
+        "novelty": 8.5,
+        "feasibility": 8.5,
+        "impact": 9.0,
+        "clarity": 8.5
+      },
+      "references": [],
+      "experimental_approach": "",
+      "detailed_ideas": {},
+      "method_details": {},
+      "refined_method_details": {},
+      "method_critiques": [],
+      "parent_id": "idea_1764242588_0",
+      "generated_at": "2025-11-27T19:24:14.912513"
+    },
+    {
+      "id": "idea_1764242654_1_idea_1764242588_0",
+      "text": "A real-time adaptive chiplet management system, employing workload profiling and predictive analytics of chiplet performance states (informed by thermal-aware models), can achieve superior cost-performance compared to static configurations by dynamically re-allocating tasks to optimize resource utilization and mitigate performance bottlenecks caused by chiplet degradation or thermal stress.",
+      "score": 8.8,
+      "rationale": "This version focuses on 'adaptive management' as a broader concept, making it more scientifically plausible. It explicitly mentions 'performance states' and 'thermal stress' as factors influencing re-allocation, directly linking to the provided evidence on thermal management and its impact. The comparison to 'static configurations' makes the cost-performance benefit more concrete and testable. It also implicitly addresses the overhead critique by framing it as an 'adaptive management system' which, if efficient, could minimize overhead.",
+      "baseline_summary": "The baseline information provided is a single phrase: 'Cost Performance Co Optimization for the Chiplet Era'. This offers no specific details about existing methods or challenges, making it impossible to summarize a baseline approach. Therefore, the hypotheses generated are based on general knowledge of chiplet architectures and optimization principles, aiming to introduce novelty beyond a hypothetical, unspecified baseline.",
+      "critiques": [],
+      "evidence": [
+        {
+          "source": "literature",
+          "title": "MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures",
+          "authors": "Lukas Pfromm, Alish Kanani, Harsh Sharma...",
+          "year": 2024,
+          "content": "Rapidly evolving artificial intelligence and machine learning applications require ever-increasing computational capabilities, while monolithic 2D design technologies approach their limits. Heterogeneous integration of smaller chiplets using a 2.5D silicon interposer and 3D packaging has emerged as a promising paradigm to address this limit and meet performance demands. These approaches offer a significant cost reduction and higher manufacturing yield than monolithic 2D integrated circuits. However, the compact arrangement and high compute density exacerbate the thermal management challenges, potentially compromising performance. Addressing these thermal modeling challenges is critical, especially as system sizes grow and different design stages require varying levels of accuracy and speed. Since no single thermal modeling technique meets all these needs, this paper introduces MFIT, a range of multi-fidelity thermal models that effectively balance accuracy and speed. These multi-fidelity models can enable efficient design space exploration and runtime thermal management. Our extensive testing on systems with 16, 36, and 64 2.5D integrated chiplets and 16x3 3D integrated chiplets demonstrates that these models can reduce execution times from days to mere seconds and milliseconds with negligible loss in accuracy.",
+          "relevance": "This paper directly addresses multi-chiplet architectures and thermal management, which is crucial for heterogeneous chiplet systems. It introduces multi-fidelity thermal models for efficient design space exploration and runtime thermal management, aligning with the hypothesis's goal of optimizing performance in chiplet systems. The concept of runtime thermal management relates to dynamic resource allocation. [Supports]",
+          "relevance_score": 0.9,
+          "url": "https://arxiv.org/abs/2410.09188v4",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Chiplet-Based RISC-V SoC with Modular AI Acceleration",
+          "authors": "Suhas Suresh Bharadwaj, Prerana Ramkumar",
+          "year": 2025,
+          "content": "Achieving high performance, energy efficiency, and cost-effectiveness while maintaining architectural flexibility is a critical challenge in the development and deployment of edge AI devices. Monolithic SoC designs struggle with this complex balance mainly due to low manufacturing yields (below 16%) at advanced 360 mm^2 process nodes. This paper presents a novel chiplet-based RISC-V SoC architecture that addresses these limitations through modular AI acceleration and intelligent system level optimization. Our proposed design integrates 4 different key innovations in a 30mm x 30mm silicon interposer: adaptive cross-chiplet Dynamic Voltage and Frequency Scaling (DVFS); AI-aware Universal Chiplet Interconnect Express (UCIe) protocol extensions featuring streaming flow control units and compression-aware transfers; distributed cryptographic security across heterogeneous chiplets; and intelligent sensor-driven load migration. The proposed architecture integrates a 7nm RISC-V CPU chiplet with dual 5nm AI accelerators (15 TOPS INT8 each), 16GB HBM3 memory stacks, and dedicated power management controllers. Experimental results across industry standard benchmarks like MobileNetV2, ResNet-50 and real-time video processing demonstrate significant performance improvements. The AI-optimized configuration achieves ~14.7% latency reduction, 17.3% throughput improvement, and 16.2% power reduction compared to previous basic chiplet implementations. These improvements collectively translate to a 40.1% efficiency gain corresponding to ~3.5 mJ per MobileNetV2 inference (860 mW/244 images/s), while maintaining sub-5ms real-time capability across all experimented workloads. These performance upgrades demonstrate that modular chiplet designs can achieve near-monolithic computational density while enabling cost efficiency, scalability and upgradeability, crucial for next-generation edge AI device applications.",
+          "relevance": "This paper proposes a chiplet-based RISC-V SoC with modular AI acceleration and 'intelligent system level optimization,' including adaptive DVFS and 'intelligent sensor-driven load migration.' Load migration is a form of dynamic re-allocation based on workload, and adaptive DVFS relates to optimizing resource utilization. This aligns well with the hypothesis's core concepts of dynamic re-allocation and optimizing performance/efficiency. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2509.18355v3",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Floorplet: Performance-aware Floorplan Framework for Chiplet Integration",
+          "authors": "Shixin Chen, Shanyi Li, Zhen Zhuang...",
+          "year": 2023,
+          "content": "A chiplet is an integrated circuit that encompasses a well-defined subset of an overall system's functionality. In contrast to traditional monolithic system-on-chips (SoCs), chiplet-based architecture can reduce costs and increase reusability, representing a promising avenue for continuing Moore's Law. Despite the advantages of multi-chiplet architectures, floorplan design in a chiplet-based architecture has received limited attention. Conflicts between cost and performance necessitate a trade-off in chiplet floorplan design since additional latency introduced by advanced packaging can decrease performance. Consequently, balancing power, performance, cost, area, and reliability is of paramount importance. To address this challenge, we propose Floorplet, a framework comprising simulation tools for performance reporting and comprehensive models for cost and reliability optimization. Our framework employs the open-source Gem5 simulator to establish the relationship between performance and floorplan for the first time, guiding the floorplan optimization of multi-chiplet architecture. The experimental results show that our framework decreases inter-chiplet communication costs by 24.81%.",
+          "relevance": "Paper 2 introduces Floorplet, a performance-aware floorplan framework for chiplet integration. It explicitly addresses the trade-off between cost and performance in chiplet architectures, and proposes a framework for optimizing floorplans considering power, performance, cost, area, and reliability. It uses simulation to establish the relationship between performance and floorplan, aiming to decrease inter-chiplet communication costs, which aligns with optimizing resource utilization and performance in a chiplet system. However, it doesn't explicitly detail dynamic re-allocation or predicted performance degradation. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2308.01672v2",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer",
+          "authors": "Harsh Sharma, Janardhan Rao Doppa, Umit Y. Ogras...",
+          "year": 2025,
+          "content": "Multi-chiplet architectures enabled by glass interposer offer superior electrical performance, enable higher bus widths due to reduced crosstalk, and have lower capacitance in the redistribution layer than current silicon interposer-based systems. These advantages result in lower energy per bit, higher communication frequencies, and extended interconnect range. However, deformation of the package (warpage) in glass interposer-based systems becomes a critical challenge as system size increases, leading to severe mechanical stress and reliability concerns. Beyond a certain size, conventional packaging techniques fail to manage warpage effectively, necessitating new approaches to mitigate warpage induced bending with scalable performance for glass interposer based multi-chiplet systems. To address these inter-twined challenges, we propose a thermal-, warpage-, and performance-aware design framework that employs architecture and packaging co-optimization. The proposed framework disintegrates the surface and embedded chiplets to balance conflicting design objectives, ensuring optimal trade-offs between performance, power, and structural reliability. Our experiments demonstrate that optimized multi-chiplet architectures from our design framework achieve up to 64.7% performance improvement and 40% power reduction compared to traditional 2.5D systems to execute deep neural network workloads with lower fabrication costs.",
+          "relevance": "Paper 3 proposes a design framework for high-performance and thermally feasible multi-chiplet architectures. It focuses on co-optimization of architecture and packaging to balance conflicting objectives like performance, power, and structural reliability, aiming for performance improvement and power reduction. While it doesn't directly address dynamic re-allocation or workload characterization, its focus on optimizing multi-chiplet systems for performance and efficiency, especially for specific workloads like deep neural networks, is highly relevant to the hypothesis's goal of optimizing cost-performance by improving efficiency and longevity. [Supports]",
+          "relevance_score": 0.7,
+          "url": "https://arxiv.org/abs/2507.18040v1",
+          "doi": ""
+        }
+      ],
+      "refine_evidence": [],
+      "iteration": 1,
+      "scores": {
+        "novelty": 8.8,
+        "feasibility": 8.8,
+        "impact": 9.0,
+        "clarity": 8.5
+      },
+      "references": [],
+      "experimental_approach": "",
+      "detailed_ideas": {},
+      "method_details": {},
+      "refined_method_details": {},
+      "method_critiques": [],
+      "parent_id": "idea_1764242588_0",
+      "generated_at": "2025-11-27T19:24:14.912513"
+    },
+    {
+      "id": "idea_1764242654_2_idea_1764242588_0",
+      "text": "Implementing a dynamic chiplet re-allocation strategy, informed by real-time workload characterization and chiplet health prediction (e.g., based on wear-out indicators and thermal profiles), will improve cost-performance by maximizing the utilization of heterogeneous chiplets and prolonging the effective operational life of the system, thereby reducing total cost of ownership.",
+      "score": 8.7,
+      "rationale": "This hypothesis refines the 'premature obsolescence' aspect into 'prolonging the effective operational life of the system' and links it to a measurable outcome: 'total cost of ownership.' It also specifies 'chiplet health prediction' with examples like 'wear-out indicators and thermal profiles,' enhancing testability. The phrase 'maximizing the utilization of heterogeneous chiplets' is a direct improvement on 'minimizing underutilized resources' by highlighting the heterogeneity aspect, which is key to chiplet design, and indirectly addresses the novelty critique by focusing on *heterogeneous* chiplet utilization.",
+      "baseline_summary": "The baseline information provided is a single phrase: 'Cost Performance Co Optimization for the Chiplet Era'. This offers no specific details about existing methods or challenges, making it impossible to summarize a baseline approach. Therefore, the hypotheses generated are based on general knowledge of chiplet architectures and optimization principles, aiming to introduce novelty beyond a hypothetical, unspecified baseline.",
+      "critiques": [],
+      "evidence": [
+        {
+          "source": "literature",
+          "title": "MFIT: Multi-Fidelity Thermal Modeling for 2.5D and 3D Multi-Chiplet Architectures",
+          "authors": "Lukas Pfromm, Alish Kanani, Harsh Sharma...",
+          "year": 2024,
+          "content": "Rapidly evolving artificial intelligence and machine learning applications require ever-increasing computational capabilities, while monolithic 2D design technologies approach their limits. Heterogeneous integration of smaller chiplets using a 2.5D silicon interposer and 3D packaging has emerged as a promising paradigm to address this limit and meet performance demands. These approaches offer a significant cost reduction and higher manufacturing yield than monolithic 2D integrated circuits. However, the compact arrangement and high compute density exacerbate the thermal management challenges, potentially compromising performance. Addressing these thermal modeling challenges is critical, especially as system sizes grow and different design stages require varying levels of accuracy and speed. Since no single thermal modeling technique meets all these needs, this paper introduces MFIT, a range of multi-fidelity thermal models that effectively balance accuracy and speed. These multi-fidelity models can enable efficient design space exploration and runtime thermal management. Our extensive testing on systems with 16, 36, and 64 2.5D integrated chiplets and 16x3 3D integrated chiplets demonstrates that these models can reduce execution times from days to mere seconds and milliseconds with negligible loss in accuracy.",
+          "relevance": "This paper directly addresses multi-chiplet architectures and thermal management, which is crucial for heterogeneous chiplet systems. It introduces multi-fidelity thermal models for efficient design space exploration and runtime thermal management, aligning with the hypothesis's goal of optimizing performance in chiplet systems. The concept of runtime thermal management relates to dynamic resource allocation. [Supports]",
+          "relevance_score": 0.9,
+          "url": "https://arxiv.org/abs/2410.09188v4",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Chiplet-Based RISC-V SoC with Modular AI Acceleration",
+          "authors": "Suhas Suresh Bharadwaj, Prerana Ramkumar",
+          "year": 2025,
+          "content": "Achieving high performance, energy efficiency, and cost-effectiveness while maintaining architectural flexibility is a critical challenge in the development and deployment of edge AI devices. Monolithic SoC designs struggle with this complex balance mainly due to low manufacturing yields (below 16%) at advanced 360 mm^2 process nodes. This paper presents a novel chiplet-based RISC-V SoC architecture that addresses these limitations through modular AI acceleration and intelligent system level optimization. Our proposed design integrates 4 different key innovations in a 30mm x 30mm silicon interposer: adaptive cross-chiplet Dynamic Voltage and Frequency Scaling (DVFS); AI-aware Universal Chiplet Interconnect Express (UCIe) protocol extensions featuring streaming flow control units and compression-aware transfers; distributed cryptographic security across heterogeneous chiplets; and intelligent sensor-driven load migration. The proposed architecture integrates a 7nm RISC-V CPU chiplet with dual 5nm AI accelerators (15 TOPS INT8 each), 16GB HBM3 memory stacks, and dedicated power management controllers. Experimental results across industry standard benchmarks like MobileNetV2, ResNet-50 and real-time video processing demonstrate significant performance improvements. The AI-optimized configuration achieves ~14.7% latency reduction, 17.3% throughput improvement, and 16.2% power reduction compared to previous basic chiplet implementations. These improvements collectively translate to a 40.1% efficiency gain corresponding to ~3.5 mJ per MobileNetV2 inference (860 mW/244 images/s), while maintaining sub-5ms real-time capability across all experimented workloads. These performance upgrades demonstrate that modular chiplet designs can achieve near-monolithic computational density while enabling cost efficiency, scalability and upgradeability, crucial for next-generation edge AI device applications.",
+          "relevance": "This paper proposes a chiplet-based RISC-V SoC with modular AI acceleration and 'intelligent system level optimization,' including adaptive DVFS and 'intelligent sensor-driven load migration.' Load migration is a form of dynamic re-allocation based on workload, and adaptive DVFS relates to optimizing resource utilization. This aligns well with the hypothesis's core concepts of dynamic re-allocation and optimizing performance/efficiency. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2509.18355v3",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Floorplet: Performance-aware Floorplan Framework for Chiplet Integration",
+          "authors": "Shixin Chen, Shanyi Li, Zhen Zhuang...",
+          "year": 2023,
+          "content": "A chiplet is an integrated circuit that encompasses a well-defined subset of an overall system's functionality. In contrast to traditional monolithic system-on-chips (SoCs), chiplet-based architecture can reduce costs and increase reusability, representing a promising avenue for continuing Moore's Law. Despite the advantages of multi-chiplet architectures, floorplan design in a chiplet-based architecture has received limited attention. Conflicts between cost and performance necessitate a trade-off in chiplet floorplan design since additional latency introduced by advanced packaging can decrease performance. Consequently, balancing power, performance, cost, area, and reliability is of paramount importance. To address this challenge, we propose Floorplet, a framework comprising simulation tools for performance reporting and comprehensive models for cost and reliability optimization. Our framework employs the open-source Gem5 simulator to establish the relationship between performance and floorplan for the first time, guiding the floorplan optimization of multi-chiplet architecture. The experimental results show that our framework decreases inter-chiplet communication costs by 24.81%.",
+          "relevance": "Paper 2 introduces Floorplet, a performance-aware floorplan framework for chiplet integration. It explicitly addresses the trade-off between cost and performance in chiplet architectures, and proposes a framework for optimizing floorplans considering power, performance, cost, area, and reliability. It uses simulation to establish the relationship between performance and floorplan, aiming to decrease inter-chiplet communication costs, which aligns with optimizing resource utilization and performance in a chiplet system. However, it doesn't explicitly detail dynamic re-allocation or predicted performance degradation. [Supports]",
+          "relevance_score": 0.8,
+          "url": "https://arxiv.org/abs/2308.01672v2",
+          "doi": ""
+        },
+        {
+          "source": "literature",
+          "title": "Designing High-Performance and Thermally Feasible Multi-Chiplet Architectures enabled by Non-bendable Glass Interposer",
+          "authors": "Harsh Sharma, Janardhan Rao Doppa, Umit Y. Ogras...",
+          "year": 2025,
+          "content": "Multi-chiplet architectures enabled by glass interposer offer superior electrical performance, enable higher bus widths due to reduced crosstalk, and have lower capacitance in the redistribution layer than current silicon interposer-based systems. These advantages result in lower energy per bit, higher communication frequencies, and extended interconnect range. However, deformation of the package (warpage) in glass interposer-based systems becomes a critical challenge as system size increases, leading to severe mechanical stress and reliability concerns. Beyond a certain size, conventional packaging techniques fail to manage warpage effectively, necessitating new approaches to mitigate warpage induced bending with scalable performance for glass interposer based multi-chiplet systems. To address these inter-twined challenges, we propose a thermal-, warpage-, and performance-aware design framework that employs architecture and packaging co-optimization. The proposed framework disintegrates the surface and embedded chiplets to balance conflicting design objectives, ensuring optimal trade-offs between performance, power, and structural reliability. Our experiments demonstrate that optimized multi-chiplet architectures from our design framework achieve up to 64.7% performance improvement and 40% power reduction compared to traditional 2.5D systems to execute deep neural network workloads with lower fabrication costs.",
+          "relevance": "Paper 3 proposes a design framework for high-performance and thermally feasible multi-chiplet architectures. It focuses on co-optimization of architecture and packaging to balance conflicting objectives like performance, power, and structural reliability, aiming for performance improvement and power reduction. While it doesn't directly address dynamic re-allocation or workload characterization, its focus on optimizing multi-chiplet systems for performance and efficiency, especially for specific workloads like deep neural networks, is highly relevant to the hypothesis's goal of optimizing cost-performance by improving efficiency and longevity. [Supports]",
+          "relevance_score": 0.7,
+          "url": "https://arxiv.org/abs/2507.18040v1",
+          "doi": ""
+        }
+      ],
+      "refine_evidence": [],
+      "iteration": 1,
+      "scores": {
+        "novelty": 8.7,
+        "feasibility": 8.7,
+        "impact": 8.8,
+        "clarity": 8.6
+      },
+      "references": [],
+      "experimental_approach": "",
+      "detailed_ideas": {},
+      "method_details": {},
+      "refined_method_details": {},
+      "method_critiques": [],
+      "parent_id": "idea_1764242588_0",
+      "generated_at": "2025-11-27T19:24:14.912513"
+    }
+  ],
+  "iterations_completed": 1,
+  "max_iterations": 2,
+  "state": "awaiting_feedback",
+  "feedback_history": [],
+  "top_ideas": [
+    "idea_1764242654_1_idea_1764242588_0"
+  ],
+  "tool_usage": {},
+  "started_at": "2025-11-27T19:23:05.311738",
+  "completed_at": null,
+  "update_time": 1764242659.8592968
+}
